@@ -1,3 +1,3 @@
 ![](jameis-1.gif)
 
-[[ http://www.sheawong.com/wp-content/uploads/2013/08/keephatin.gif | height = 100px ]]
+[[ https://media.giphy.com/media/IeihB8fUmpZlgneSA7/giphy.gif | height = 100px ]]
